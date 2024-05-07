@@ -16,7 +16,7 @@
 </ol>
 
 <div style="padding: 20px;">
-  <img src="images/getting-started/devcontainers/1.png" alt="Image 1">
+  <img src="getting-started/images/devcontainers/1.png" alt="Image 1">
 </div>
 
 <h2>Steps</h2>
@@ -49,8 +49,8 @@
     trigger it manually by pressing CTRL+SHIFT+P and selecting "Dev Containers: Reopen in a container."</li>
 
   <div style="padding: 20px;">
-    <img src="images/getting-started/devcontainers/3.png" alt="Image 1" style="margin-right: 20px;">
-    <img src="images/getting-started/devcontainers/2.png" alt="Image 2">
+    <img src="getting-started/images/devcontainers/3.png" alt="Image 1" style="margin-right: 20px;">
+    <img src="getting-started/images/devcontainers/2.png" alt="Image 2">
   </div>
 
   <li style="margin-bottom: 10px;">Once you press reopen in a container it will take time for the first time to build
@@ -62,7 +62,7 @@
     After the devcontainer builds, it will automatically open in another VSCode window. From there, you can start a new
     terminal and access the devcontainer terminal.
     <div style="padding: 20px;">
-      <img src="images/getting-started/devcontainers/4.png" alt="Image 4">
+      <img src="getting-started/images/devcontainers/4.png" alt="Image 4">
     </div>
   </li>
 
@@ -75,14 +75,14 @@
   <li style="margin-bottom: 10px;">
     After finishing the development just close the container by also typing CTRL+SHIFT+P and choose close remote connection
     <div style="padding: 20px;">
-      <img src="images/getting-started/devcontainers/5.png" alt="Image 5">
+      <img src="getting-started/images/devcontainers/5.png" alt="Image 5">
     </div>
   </li>
 
   <li style="margin-bottom: 10px;">
     Next time you want to open the container we won't be building it again we will just execute it and it will be found in the remote connection extension on vscode sidebar as shown
     <div style="padding: 20px;">
-      <img src="images/getting-started/devcontainers/6.png" alt="Image 6">
+      <img src="getting-started/images/devcontainers/6.png" alt="Image 6">
     </div>
   </li>
 </ol>
