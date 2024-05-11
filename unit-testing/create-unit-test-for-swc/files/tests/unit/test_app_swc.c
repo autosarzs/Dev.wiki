@@ -1,0 +1,22 @@
+#include "unity.h"
+#include "unity_fixture.h"
+
+
+TEST_GROUP(TEST_GROUP_NAME);
+
+TEST_SETUP(TEST_GROUP_NAME)
+{
+}
+
+TEST_TEAR_DOWN(TEST_GROUP_NAME)
+{
+}
+
+TEST(TEST_GROUP_NAME, TC1)
+{
+
+}
+TEST(TEST_GROUP_NAME, TC2)
+{
+
+}

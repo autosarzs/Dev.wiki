@@ -1,0 +1,8 @@
+#include "unity.h"
+#include "unity_fixture.h"
+
+TEST_GROUP_RUNNER(TEST_GROUP_NAME)
+{
+  RUN_TEST_CASE(TEST_GROUP_NAME, TC1);
+  RUN_TEST_CASE(TEST_GROUP_NAME, TC2);
+}
